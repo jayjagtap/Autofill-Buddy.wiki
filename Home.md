@@ -1,6 +1,6 @@
 # Welcome to the Autofill-Buddy wiki!
 
-** Motivation - **
+**Motivation-**
 * As a student who is looking for a job/internship how many applications have you sent out? We're 100% sure that most of your answers would be close to 400-500 applications!
 * We are doing the same, constantly sending out applications daily and it is cumbersome to copy and paste data from your resume.
 * The Automatic Resume Parser fails to read some sections or it merges 2 sections of your internship and your projects and you have to edit it constantly.
